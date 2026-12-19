@@ -1,0 +1,16 @@
+{
+  "title": "RAM-Net: A Resource-Aware Multi-Modality Network for Breast Cancer Classification Using Spatial and Frequency Feature Fusion (code)",
+  "description": "Source code of RAM-Net, a dual-domain (spatial and DCT frequency) network with mixture-of-experts refinement and efficient self-attention for breast cancer classification on ultrasound, histopathology, and mammography images. Includes the main training script and the scripts for the leakage-free evaluation, ablations, baselines, calibration, Grad-CAM localisation, and latency/memory measurements.",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": ["breast cancer", "deep learning", "frequency domain", "DCT", "mixture of experts", "medical image classification"],
+  "creators": [
+    {"name": "Khan, Muhammad Moosa Raza", "affiliation": "HITEC University Taxila"},
+    {"name": "Zaman, Mussarat", "affiliation": "HITEC University Taxila"},
+    {"name": "Zafar, Mehwish", "affiliation": "HITEC University Taxila"},
+    {"name": "Alrayes, Fatma S.", "affiliation": "Princess Nourah Bint Abdulrahman University"},
+    {"name": "Khayyat, Khalid M Jamil", "affiliation": "Umm Al-Qura University"},
+    {"name": "Shah, Syed Tariq", "affiliation": "University of Essex"},
+    {"name": "Attique, Muhammad", "affiliation": "Korea University"}
+  ]
+}
