@@ -1,0 +1,14 @@
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+PyWavelets
+matplotlib
+seaborn
+tqdm
+fvcore
+openpyxl
